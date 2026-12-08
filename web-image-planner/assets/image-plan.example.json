@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "project": "範例品牌官網",
+  "brand_source": "docs/brand-style.md（主色 #1F4E79、輔色 #F2A541、背景 #FAF7F2、字體 Noto Sans TC）",
+  "inbox": "image-inbox",
+  "public_dir": "public",
+  "src_dirs": ["src", "app", "components"],
+  "defaults": { "quality": 80, "max_kb": 300, "focus": "center" },
+  "slots": [
+    {
+      "id": "home-bg-wave",
+      "page": "/",
+      "section": "全頁背景",
+      "purpose": "動態底圖",
+      "meaning": "流動、持續前進的感覺",
+      "method": "A",
+      "reason": "用品牌主色做 Canvas 波紋，0 KB 圖檔、可隨深色模式換色",
+      "decorative": true,
+      "status": "planned",
+      "notes": "components/WaveBg.tsx"
+    },
+    {
+      "id": "home-hero",
+      "page": "/",
+      "section": "Hero",
+      "purpose": "首屏主視覺",
+      "meaning": "專業但親切的在地品牌",
+      "method": "D",
+      "reason": "第一眼印象，張數少、品質要求最高",
+      "width": 1920,
+      "height": 1080,
+      "final": "public/images/home/home-hero.webp",
+      "placeholder": "public/images/home/home-hero.placeholder.svg",
+      "alt": "店主在明亮的小店櫃檯後微笑整理花束",
+      "focus": "right",
+      "max_kb": 350,
+      "status": "planned"
+    },
+    {
+      "id": "about-cafe-scene",
+      "page": "/about",
+      "section": "品牌故事",
+      "purpose": "情境照",
+      "meaning": "在地、溫暖、手作的日常感",
+      "method": "B",
+      "reason": "需要真實情境照，圖庫素材多；需確認授權",
+      "width": 1600,
+      "height": 1000,
+      "final": "public/images/about/about-cafe-scene.webp",
+      "placeholder": "public/images/about/about-cafe-scene.placeholder.svg",
+      "alt": "早晨陽光下，木桌上正在手沖的一杯咖啡",
+      "max_kb": 250,
+      "status": "planned",
+      "source": {
+        "site": "",
+        "url": "",
+        "author": "",
+        "author_url": "",
+        "license": "",
+        "license_url": "",
+        "downloaded": ""
+      }
+    }
+  ]
+}
